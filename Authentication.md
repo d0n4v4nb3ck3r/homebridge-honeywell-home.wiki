@@ -6,12 +6,12 @@ After entering your information, you will see a `access_token` & `refresh_token`
 
 **Note:** Your `access_token` & `refresh_token` are used to access the Honeywell API, if you get error that looks like this: 
 
-`[Homebridge] [12/31/2019, 1:54:22 PM] [HoneywellHome] _roundTrip error: HTTP response 401 Unauthorized
+`[Homebridge] [12/31/2019, 1:54:22 PM] [HoneywellHome] _roundTrip error: HTTP response 401 Unauthorized`
 
-[Homebridge] [12/31/2019, 1:54:22 PM] [HoneywellHome] roundTrip locations: Error: HTTP response 401 Unauthorized
+`[Homebridge] [12/31/2019, 1:54:22 PM] [HoneywellHome] roundTrip locations: Error: HTTP response 401 Unauthorized`
 
-[Homebridge] [12/31/2019, 1:54:22 PM] [HoneywellHome] details { code: '401', message: 'Invalid or expired accesstoken' }
+`[Homebridge] [12/31/2019, 1:54:22 PM] [HoneywellHome] details { code: '401', message: 'Invalid or expired accesstoken' }`
 
-[Homebridge] [12/31/2019, 1:54:22 PM] [HoneywellHome] poll failed:Error: HTTP response 401 Unauthorized~.`
+`[Homebridge] [12/31/2019, 1:54:22 PM] [HoneywellHome] poll failed:Error: HTTP response 401 Unauthorized~.`
 
 You will have to get a new `access_token` & `refresh_token`.
