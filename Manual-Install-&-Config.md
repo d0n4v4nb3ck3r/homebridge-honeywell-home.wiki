@@ -1,5 +1,6 @@
-
+```
 npm install -g --unsafe-perm homebridge-honeywell-home
+```
 
 There are four values you need to put into the credentials object below.
 
