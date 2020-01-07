@@ -16,3 +16,9 @@ The honeywell-api repository explains how to generate these. If you're already r
     }
 ]
 ```
+
+Otherwise,
+you are going to add a new entry to the `platforms` array.
+
+This is a "dynamic" platform plugin,
+so it will automatically look for all devices accessible to your Honeywell Home account.
