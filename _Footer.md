@@ -1,1 +1,0 @@
-# [npm](https://www.npmjs.com/package/homebridge-honeywell-home)
