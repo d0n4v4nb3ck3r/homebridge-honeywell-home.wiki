@@ -26,6 +26,3 @@ The [HoneywellHome API](https://github.com/donavanbecker/honeywellhome-api) expl
 
 Otherwise,
 you are going to add a new entry to the `platforms` array.
-
-This is a "dynamic" platform plugin,
-so it will automatically look for all devices accessible to your Honeywell Home account.
