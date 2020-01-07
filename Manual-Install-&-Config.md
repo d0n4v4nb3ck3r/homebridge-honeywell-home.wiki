@@ -1,3 +1,5 @@
+To Manually install homebridge-honeywell-home run this command:
+
 ```
 npm install -g --unsafe-perm homebridge-honeywell-home
 ```
