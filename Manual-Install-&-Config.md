@@ -16,8 +16,6 @@ The [HoneywellHome API](https://github.com/donavanbecker/honeywellhome-api) expl
         "name": "HoneywellHome",
         "credentials": {
             "consumerKey": "...",
-            "consumerSecret": "...",
-            "accessToken": "...",
             "refreshToken": "..."
         }
     }
