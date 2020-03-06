@@ -11,7 +11,6 @@ The default is `"ttl: 60"`.
         "credentials": {
             "consumerKey": "...",
             "consumerSecret": "...",
-            "accessToken": "...",
             "refreshToken": "..."
         },
         "options": {
