@@ -14,7 +14,7 @@ The default is `"ttl: 60"`.
             "refreshToken": "..."
         },
         "options": {
-            "ttl": 600,
+            "ttl": 1800,
             "debug": true
         }
     }
