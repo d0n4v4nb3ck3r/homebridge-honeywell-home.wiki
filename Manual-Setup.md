@@ -1,14 +1,12 @@
-### Install
-To Manually install homebridge-honeywell-home run this command:
+### Manual Install
 
 ```
 npm install -g --unsafe-perm homebridge-honeywell-home
 ```
-### Configuration
-There are four values you need to put into the credentials object below.
+### Optional Configuration
+There are three values you need to put into the credentials object below.
 
 The [HoneywellHome API](https://github.com/donavanbecker/honeywellhome-api) explains how to generate these. If you're already running homebridge on your system, then you already have a ~/.homebridge/config.json file.
-
 ```
 "platforms": [
     {
@@ -16,12 +14,17 @@ The [HoneywellHome API](https://github.com/donavanbecker/honeywellhome-api) expl
         "name": "HoneywellHome",
         "credentials": {
             "consumerKey": "...",
-            "refreshToken": "...",
-            "notice": "Keep your tokens a secret!"
+            "consumerSecret": "...",
+            "refreshToken": "..."
+        },
+        "options": {
+            "ttl": 1800,
+            "debug": true
         }
     }
 ]
 ```
+The `options` line may be omitted.
 
-Otherwise,
-you are going to add a new entry to the `platforms` array.
+If present, `options.ttl` indicates the number of seconds between polls of the Honeywell Home service.
+The default is `"ttl: 1800"`.
