@@ -1,0 +1,1 @@
+[![GitHub Workflow Status](https://img.shields.io/github/workflow/status/donavanbecker/homebridge-honeywell-home/Publish-Beta)](https://github.com/donavanbecker/homebridge-honeywell-home/actions?query=workflow%3APublish-Beta)
