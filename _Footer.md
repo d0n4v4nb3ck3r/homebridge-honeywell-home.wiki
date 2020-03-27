@@ -1,10 +1,4 @@
 <!-- THIS IS THE FOOTER MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
 
-### Installation
-* [[Home]]
-* [[Beta|Beta]]
-* [[Changelog|Changelog]]
-* [[Credit|Credit]]
-* [[Manual Setup|Manual Setup]]
-
+# [[Back to Github Repo|https://github.com/donavanbecker/homebridge-honeywell-home]]
 <!-- THIS IS THE FOOTER MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
