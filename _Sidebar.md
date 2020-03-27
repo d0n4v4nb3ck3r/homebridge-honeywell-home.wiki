@@ -3,7 +3,7 @@
 ### Installation
 * [[Home]]
 * [[Beta|Beta]]
-* [[Linux|Install Homebridge on Debian or Ubuntu Linux]]
+* [[Changelog| Changelog]]
 * [[macOS|Install Homebridge on macOS]]
 * [[Windows 10|Install Homebridge on Windows 10]]
 * [[Docker|Install Homebridge on Docker]]
