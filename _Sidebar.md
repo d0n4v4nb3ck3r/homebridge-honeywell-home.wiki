@@ -1,7 +1,7 @@
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
 
 ### Installation
-* [[Home]]
+* [[Home]Homebridge Honeywell Home Wiki]
 * [[Beta|Beta]]
 * [[Changelog|Changelog]]
 * [[Credit|Credit]]
