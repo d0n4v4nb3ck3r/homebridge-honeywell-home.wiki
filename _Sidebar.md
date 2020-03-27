@@ -2,7 +2,7 @@
 
 ### Installation
 * [[Home]]
-* [[Raspberry Pi|Install Homebridge on Raspbian]]
+* [[Beta|Beta]]
 * [[Linux|Install Homebridge on Debian or Ubuntu Linux]]
 * [[macOS|Install Homebridge on macOS]]
 * [[Windows 10|Install Homebridge on Windows 10]]
