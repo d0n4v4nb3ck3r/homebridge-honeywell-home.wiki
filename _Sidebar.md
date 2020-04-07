@@ -8,6 +8,6 @@
 * [[Manual Setup|Manual Setup]]
 
 ### HoneywellHome API
-* [[Honeywell Home API|Honeywell Home API]]
+* [[Credentials|Credentials]]
 
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
