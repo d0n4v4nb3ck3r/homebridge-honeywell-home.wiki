@@ -6,7 +6,7 @@ npm install -g --unsafe-perm homebridge-honeywell-home
 ### Optional Configuration
 There are three values you need to put into the credentials object below.
 
-The [HoneywellHome API](https://github.com/donavanbecker/honeywellhome-api) explains how to generate these. If you're already running homebridge on your system, then you already have a ~/.homebridge/config.json file.
+The [HoneywellHome API](https://github.com/homebridge-plugins/honeywellhome-api) explains how to generate these. If you're already running homebridge on your system, then you already have a ~/.homebridge/config.json file.
 ```
 "platforms": [
     {
