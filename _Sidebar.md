@@ -2,6 +2,7 @@
 
 ### Installation
 * [[Home]]
+* [[Fan Modes|Fan Modes]]
 * [[Beta|Beta]]
 * [[Changelog|Changelog]]
 * [[Credit|Credit]]
