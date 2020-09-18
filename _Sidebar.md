@@ -2,13 +2,13 @@
 
 ### Installation
 * [[Home]]
-* [[Fan Modes|Fan Modes]]
 * [[Beta|Beta]]
-* [[Changelog|Changelog]]
-* [[Credit|Credit]]
+* [[Fan Modes|Fan Modes]]
 * [[Manual Setup|Manual Setup]]
+* [[Other Plugins|Other Plugins]]
+* [[Credit|Credit]]
 
 ### HoneywellHome API
-* [[Credentials|Credentials]]
+* [[Honeywell Home|https://developer.honeywellhome.com]]
 
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->

@@ -1,2 +1,0 @@
-### Status
-[![GitHub Workflow Status](https://img.shields.io/github/workflow/status/donavanbecker/homebridge-honeywell-home/Update-Changelog)](https://github.com/donavanbecker/homebridge-honeywell-home/actions?query=workflow%3AUpdate-Changelog)

@@ -5,7 +5,7 @@
 [![GitHub Workflow Status](https://img.shields.io/npm/v/homebridge-honeywell-home/beta)](https://www.npmjs.com/package/homebridge-honeywell-home?activeTab=versions)
 
 ### Publish Status
-[![GitHub Workflow Status](https://img.shields.io/github/workflow/status/donavanbecker/homebridge-honeywell-home/Publish-Beta)](https://github.com/donavanbecker/homebridge-honeywell-home/actions?query=workflow%3APublish-Beta)
+[![Node-CI Beta](https://github.com/donavanbecker/homebridge-honeywell-home/workflows/Node-CI%20Beta/badge.svg)](https://github.com/donavanbecker/homebridge-honeywell-home/actions?query=workflow%3A%22Node-CI+Beta%22)
 
 
 ### Install Beta
