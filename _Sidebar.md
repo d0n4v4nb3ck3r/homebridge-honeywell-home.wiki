@@ -12,6 +12,6 @@
 * [[Fan Modes]]
 
 ### HoneywellHome
-* [[Honeywell Home Developer API|https://developer.honeywellhome.com]]
+* [[HoneywellHome Developer API|https://developer.honeywellhome.com]]
 
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
