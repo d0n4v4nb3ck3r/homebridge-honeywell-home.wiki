@@ -2,10 +2,12 @@
 
 ### **Setup**
 * [[Home]]
+* [[Installation]]
 * [[Configuration]]
 * [[Beta Version]]
 * [[Node Version]]
-* [[Credit]]
+* [[Uninstallation]]
+
 
 ### **Features**
 * [[Supported Devices]]
