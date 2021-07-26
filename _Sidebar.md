@@ -2,14 +2,14 @@
 
 ### **Installation**
 * [[Home]]
-* [[Configuration|Configuration]]
-* [[Beta Version |Beta Version]]
-* [[Node Version|Node Version]]
-* [[Credit|Credit]]
+* [[Configuration]]
+* [[Beta Version]]
+* [[Node Version]]
+* [[Credit]]
 
 ### **Features**
 * [[Supported Devices]]
-* [[Fan Modes|Fan Modes]]
+* [[Fan Modes]]
 
 ### HoneywellHome API
 * [[Honeywell Home|https://developer.honeywellhome.com]]
