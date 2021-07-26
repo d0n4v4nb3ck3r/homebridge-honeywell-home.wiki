@@ -2,9 +2,9 @@
 
 ### Installation
 * [[Home]]
+* [[Configuration | Configuration]]
 * [[Beta|Beta]]
 * [[Fan Modes|Fan Modes]]
-* [[Manual Setup|Manual Setup]]
 * [[Node Version|Node Version]]
 * [[Credit|Credit]]
 
