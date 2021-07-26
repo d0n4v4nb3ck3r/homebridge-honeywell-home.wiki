@@ -9,9 +9,6 @@ If you have already uninstalled the plugin and found remaining accessories in yo
 
     <img alt="Screenshot 2021-02-10 at 11 39 19" src="https://user-images.githubusercontent.com/43026681/107505549-c5098780-6b94-11eb-969a-67b9ef8eb372.png">
 
-    #### HOOBS UI
-    <img alt="Screenshot 2021-02-10 at 11 38 10" src="https://user-images.githubusercontent.com/43026681/107505544-c2a72d80-6b94-11eb-875d-99ec26a8f4d5.png">
-
     or by editing your configuration file directly.
 
 2. **Restart Homebridge**
@@ -20,4 +17,4 @@ If you have already uninstalled the plugin and found remaining accessories in yo
 
 3. **Uninstall the plugin as normal**
 
-    Use the 'Uninstall' option in the Homebridge/HOOBS UI to remove the plugin.
+    Use the 'Uninstall' option in the Homebridge UI to remove the plugin.
