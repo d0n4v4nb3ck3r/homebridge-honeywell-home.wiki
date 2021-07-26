@@ -19,7 +19,7 @@
 
 - [[Common Issues]]
 - [Support Request](https://github.com/donavanbecker/homebridge-honeywell-home/issues/new/choose)
-- [Changelog](https://github.com/donavanbecker/homebridge-honeywellphome/blob/latest/CHANGELOG.md)
+- [Changelog](https://github.com/donavanbecker/homebridge-honeywell-home/blob/latest/CHANGELOG.md)
 - [About Me](https://github.com/sponsors/donavanbecker)
 
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
