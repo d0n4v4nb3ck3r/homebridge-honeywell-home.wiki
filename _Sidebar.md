@@ -5,7 +5,6 @@
 * [[Beta|Beta]]
 * [[Fan Modes|Fan Modes]]
 * [[Manual Setup|Manual Setup]]
-* [[Other Plugins|Other Plugins]]
 * [[Credit|Credit]]
 
 ### HoneywellHome API
