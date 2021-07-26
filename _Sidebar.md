@@ -3,7 +3,7 @@
 ### Installation
 * [[Home]]
 * [[Configuration|Configuration]]
-* [[Beta|Beta]]
+* [[Beta Version |Beta Version]]
 * [[Fan Modes|Fan Modes]]
 * [[Node Version|Node Version]]
 * [[Credit|Credit]]
