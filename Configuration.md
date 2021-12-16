@@ -24,8 +24,7 @@
 "options.debug",
 "disablePlugin"
 
-
-<a><img src="https://user-images.githubusercontent.com/9875439/145664169-738c7b24-3cca-49fd-961a-5921891755f9.png" width="500px"></a>
+<a><img src="https://user-images.githubusercontent.com/9875439/146436768-0f2c7c01-a066-45ff-a548-d6c21d303f93.png" width="500px"></a><a><img src="https://user-images.githubusercontent.com/9875439/146436771-00bff1fd-0308-4e39-8525-c22aa5885478.png" width="500px"></a><a><img src="https://user-images.githubusercontent.com/9875439/146436778-26d57fcc-a404-40e3-a2ac-888f4d325120.png" width="500px"></a><a><img src="https://user-images.githubusercontent.com/9875439/146436781-3ddf31d1-8278-401a-b12b-3bf7aea58280.png" width="500px"></a><a><img src="https://user-images.githubusercontent.com/9875439/146436785-8d667986-a7f8-4820-8f99-658cf1d2680d.png" width="500px"></a><a><img src="https://user-images.githubusercontent.com/9875439/146436788-f1ec193c-1141-47d4-bbe0-26d0ec55a952.png" width="500px"></a><a><img src="https://user-images.githubusercontent.com/9875439/146436789-fe039dbe-7104-4d74-a7b1-45cb77717e32.png" width="500px"></a>
 
 ### Breakdown of each Config option:
 `Name`: defaults `SwitchBot`, what will show up in the log to identify the plugin, and is not an option in the Plugin Config UI
