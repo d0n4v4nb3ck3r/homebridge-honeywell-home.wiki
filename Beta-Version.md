@@ -4,7 +4,7 @@ There is no need to uninstall your current version of the plugin for any of thes
 
 The current versions of the plugin are:
 
-[![GitHub Workflow Status](https://img.shields.io/npm/v/@homebridge-plugins/homebridge-resideo)](https://www.npmjs.com/package/homebridge-honeywell-home?activeTab=versions) [![GitHub Workflow Status](https://img.shields.io/npm/v/@homebridge-plugins/homebridge-resideo/beta)](https://www.npmjs.com/package/@homebridge-plugins/homebridge-resideo?activeTab=versions)
+[![GitHub Workflow Status](https://img.shields.io/npm/v/@homebridge-plugins/homebridge-resideo)](https://www.npmjs.com/package/@homebridge-plugins/homebridge-resideo?activeTab=versions) [![GitHub Workflow Status](https://img.shields.io/npm/v/@homebridge-plugins/homebridge-resideo/beta)](https://www.npmjs.com/package/@homebridge-plugins/homebridge-resideo?activeTab=versions)
 
 ### Homebridge (UI)
 
