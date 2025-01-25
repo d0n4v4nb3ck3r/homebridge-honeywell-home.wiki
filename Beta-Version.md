@@ -4,7 +4,7 @@ There is no need to uninstall your current version of the plugin for any of thes
 
 The current versions of the plugin are:
 
-[![GitHub Workflow Status](https://img.shields.io/npm/v/homebridge-honeywell-home)](https://www.npmjs.com/package/homebridge-honeywell-home?activeTab=versions) [![GitHub Workflow Status](https://img.shields.io/npm/v/homebridge-honeywell-home/beta)](https://www.npmjs.com/package/homebridge-honeywell-home?activeTab=versions)
+[![GitHub Workflow Status](https://img.shields.io/npm/v/@homebridge-plugins/homebridge-resideo)](https://www.npmjs.com/package/homebridge-honeywell-home?activeTab=versions) [![GitHub Workflow Status](https://img.shields.io/npm/v/@homebridge-plugins/homebridge-resideo/beta)](https://www.npmjs.com/package/@homebridge-plugins/homebridge-resideo?activeTab=versions)
 
 ### Homebridge (UI)
 
@@ -21,13 +21,13 @@ If Homebridge is installed using Docker use the following commands.
 To install the beta version:
 
 ```bash
-docker exec <container-name> npm install homebridge-honeywell-home@beta
+docker exec <container-name> npm install @homebridge-plugins/homebridge-resideo@beta
 ```
 
 To revert back to the latest stable version:
 
 ```bash
-docker exec <container-name> npm install homebridge-honeywell-home@latest
+docker exec <container-name> npm install @homebridge-plugins/homebridge-resideo@latest
 ```
 
 ### Homebridge (CLI)
@@ -37,13 +37,13 @@ These commands will only work if you are using a platform which installs plugins
 To install the beta, run the following command in your Homebridge terminal. 
 
 ```bash
-sudo npm install --unsafe-perm -g homebridge-honeywell-home@beta -g
+sudo npm install --unsafe-perm -g @homebridge-plugins/homebridge-resideo@beta
 ```
 
 To revert back to the stable version, run the following command in your Homebridge terminal.
 
 ```bash
-sudo npm install --unsafe-perm -g homebridge-honeywell-home@latest
+sudo npm install --unsafe-perm -g @homebridge-plugins/homebridge-resideo@latest
 ```
 
 You will need to restart Homebridge each time you change the version of the plugin.
