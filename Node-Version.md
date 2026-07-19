@@ -1,11 +1,11 @@
 ## Supported Node Versions
 
-* The recommended version of Node to run Homebridge with is currently v14.17.3
-* This plugin works with Node v12 and v14 - the versions of node that Homebridge officially supports
-* This plugin should work with Node v10 and v16 - however Homebridge **does not** officially support these versions
+- This plugin officially supports Node `v22` and `v24` - any other major version is not supported
+- The recommended version is the latest release of `v24`:
+
+    ![node version](https://badgen.net/homebrew/v/node?label=nodejs&color=green)
 
 ## Updating Node
 
-### Homebridge
-
-* See the [How To Update Node.js](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js) article on the Homebridge wiki.
+- See the [How To Update Node.js](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js) article on the Homebridge wiki.
+- If you use the Homebridge UI, you can also update Node from the UI itself (a banner is shown when an update is available).

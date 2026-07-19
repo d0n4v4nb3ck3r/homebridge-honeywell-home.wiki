@@ -2,23 +2,22 @@
 
 ### Homebridge UI
 
-Simply go to the 'Plugins' page, search `homebridge-honeywell-home` and click 'Install'.
+Simply go to the 'Plugins' page, search `Resideo` and install the `@homebridge-plugins/homebridge-resideo` plugin.
 
 ### Manually
 
 This will only work if you are using a platform which installs plugins globally.
 
 ```bash
-sudo npm install -g --unsafe-perm homebridge-honeywell-home
+sudo npm i -g @homebridge-plugins/homebridge-resideo
 ```
 
 ## 2. Configure
 
-If you use the Homebridge UI then a configuration screen will appear after installing the plugin where you can enter your HoneywellHome CustomerKey and CustomerSecret you got from the [Honeywell Home Developer Website](https://developer.honeywellhome.com).
+If you use the Homebridge UI then a configuration screen will appear after installing the plugin which can walk you through linking your Resideo account (much easier than creating the developer credentials manually).
 
 See the [[Configuration]] page for JSON configuration templates and other optional settings if editing the configuration manually.
 
-
 ## 3. Restart
 
-And voila your supported Honeywell Home devices *should* be added to your Homebridge instance.
+And voila, your Resideo devices *should* be added to your Homebridge instance.

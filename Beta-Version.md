@@ -1,53 +1,34 @@
-If you're feeling brave, I also have a beta version, often with new features or code changes that needs testing. There are different methods of updating, based on the platform that you are running Homebridge on.
+Sometimes fixes and new features are trialled in a beta version of the plugin before they are released to everyone. If you have been asked on a GitHub issue to try a beta version (or you just want the newest changes early), here is how.
 
-There is no need to uninstall your current version of the plugin for any of these platforms.
+## What a beta version is
 
-The current versions of the plugin are:
+- Beta versions are published to npm on the `beta` tag, with version numbers like `1.2.3-beta.0`
+- The current beta version (if there is one newer than the release) is shown here:
 
-[![GitHub Workflow Status](https://img.shields.io/npm/v/@homebridge-plugins/homebridge-resideo)](https://www.npmjs.com/package/@homebridge-plugins/homebridge-resideo?activeTab=versions) [![GitHub Workflow Status](https://img.shields.io/npm/v/@homebridge-plugins/homebridge-resideo/beta)](https://www.npmjs.com/package/@homebridge-plugins/homebridge-resideo?activeTab=versions)
+    [![npm](https://img.shields.io/npm/v/@homebridge-plugins/homebridge-resideo/beta?label=beta)](https://www.npmjs.com/package/@homebridge-plugins/homebridge-resideo?activeTab=versions)
 
-### Homebridge (UI)
+## Install via the Homebridge UI (recommended)
 
-You can use the 'Install Previous Version' feature to install a beta version.
+1. Go to the 'Plugins' page
+2. Click the wrench icon on the plugin and choose 'Manage Version'
+3. Select the version labelled `beta` and click 'Install'
+4. Restart Homebridge when prompted
 
-![Feature Icon](https://user-images.githubusercontent.com/43026681/109934132-11437580-7cc4-11eb-9e50-e504c8a754fc.png)
-
-This icon can be used to select a version of the plugin to install. The latest beta version is usually at the top of the list.
-
-### Homebridge (Docker)
-
-If Homebridge is installed using Docker use the following commands.
-
-To install the beta version:
+## Install via the terminal
 
 ```bash
-docker exec <container-name> npm install @homebridge-plugins/homebridge-resideo@beta
+sudo npm i -g @homebridge-plugins/homebridge-resideo@beta
 ```
 
-To revert back to the latest stable version:
+## Go back to the release version
+
+Use the same 'Manage Version' screen and select the `latest` version, or run:
 
 ```bash
-docker exec <container-name> npm install @homebridge-plugins/homebridge-resideo@latest
+sudo npm i -g @homebridge-plugins/homebridge-resideo@latest
 ```
 
-### Homebridge (CLI)
+## Notes
 
-These commands will only work if you are using a platform which installs plugins globally.
-
-To install the beta, run the following command in your Homebridge terminal. 
-
-```bash
-sudo npm install --unsafe-perm -g @homebridge-plugins/homebridge-resideo@beta
-```
-
-To revert back to the stable version, run the following command in your Homebridge terminal.
-
-```bash
-sudo npm install --unsafe-perm -g @homebridge-plugins/homebridge-resideo@latest
-```
-
-You will need to restart Homebridge each time you change the version of the plugin.
-
-## Feedback
-If you experience an issue with the beta package then do create an issue on GitHub and mention that you are using the beta 😄.
-
+- After a fix is released properly, old beta versions are deprecated on npm - you may see a deprecation notice in your logs or the UI, which simply means it is time to move back to the `latest` version.
+- If you are testing a fix, it often helps to also capture debug logs: enable Homebridge debug mode (Homebridge UI → Settings → Log Settings → debug level) and restart.

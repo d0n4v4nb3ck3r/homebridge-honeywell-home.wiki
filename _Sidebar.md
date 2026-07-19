@@ -1,25 +1,17 @@
-<!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
-
-### **Setup**
-
-* [[Home]]
+**Setup**
 * [[Installation]]
 * [[Configuration]]
 * [[Beta Version]]
 * [[Node Version]]
-* [[Uninstallation]]
 
-
-### **Features**
-
+**Features**
 * [[Supported Devices]]
 * [[Fan Modes]]
 
-### **Help/About**
-
-- [[Common Issues]]
-- [Support Request](https://github.com/donavanbecker/homebridge-honeywell-home/issues/new/choose)
-- [Changelog](https://github.com/donavanbecker/homebridge-honeywell-home/blob/latest/CHANGELOG.md)
-- [About Me](https://github.com/sponsors/donavanbecker)
-
-<!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
+**Help/About**
+* [[Common Errors]]
+* [[Uninstallation]]
+* [[Credit]]
+* [Support Request](https://github.com/homebridge-plugins/homebridge-resideo/issues/new/choose)
+* [Changelog](https://github.com/homebridge-plugins/homebridge-resideo/blob/latest/CHANGELOG.md)
+* [About Me](https://github.com/sponsors/bwp91)
