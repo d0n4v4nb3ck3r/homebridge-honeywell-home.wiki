@@ -14,7 +14,7 @@ sudo npm i -g @homebridge-plugins/homebridge-resideo
 
 ## 2. Configure
 
-If you use the Homebridge UI then a configuration screen will appear after installing the plugin which can walk you through linking your Resideo account (much easier than creating the developer credentials manually).
+If you use the Homebridge UI then a configuration screen will appear after installing the plugin. Its **Account** tab walks you through linking your Resideo account — it runs a small sign-in helper on your Homebridge machine so you never have to handle the login tokens yourself (much easier than creating the developer credentials manually).
 
 > [!IMPORTANT]
 > Two different Resideo accounts are involved, and it is easy to mix them up:
