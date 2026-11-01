@@ -1,12 +1,25 @@
-Update if you have issues that happen a lot.
+Here are some of the common problems you may experience with the plugin and how to resolve them.
 
-### Clear Cache:
+### "Missing Access Token. Re-Link Your Resideo Account."
 
-* To Clear Cache, Click the 3 dots in the far right corner.
-* Click Homebridge Settings
-* Scroll down till you get to `Remove Single Cached Accessory`
-* Click the Arrow pointing.
-<img width="1439" alt="Screen Shot 2021-10-22 at 11 20 29 AM" src="https://user-images.githubusercontent.com/9875439/138489986-25810ea7-b4cb-4ab8-8c72-ec5b72a88a7b.png">
-* Then Find the Honeywell Accessory you want to clear
-* Click the Trash Can.
-<img width="817" alt="Screen Shot 2021-10-22 at 11 21 38 AM" src="https://user-images.githubusercontent.com/9875439/138490011-5c6c1d54-8530-4271-a5f9-67b3dc53f353.png">
+The plugin could not get an access token from Resideo, so it cannot find your devices. You may also see `Please re-link your account in the Homebridge UI.`
+
+* Open the plugin settings in the Homebridge UI and go to the **Account** tab.
+* Enter your Consumer Key and Consumer Secret, click **Continue**, and sign in with your Honeywell Home / Resideo app account.
+* Restart Homebridge.
+
+### "Too Many Requests"
+
+Resideo limits how often its API can be called. If you see `Too Many Requests` in the log, the plugin is asking for updates too often.
+
+* Increase the **Refresh Rate** in the plugin settings. This is the number of seconds between updates, so a bigger number means fewer requests. Each device also has its own **Device Refresh Rate**.
+* Restart Homebridge.
+
+### Clear Cache
+
+To remove a single Resideo accessory from the Homebridge cache:
+
+* In the Homebridge UI, open **Settings**.
+* In the **Accessories** section, click **Remove Individual Accessories**.
+* Find the Resideo accessory you want to remove, and remove it.
+* Homebridge restarts, and the plugin adds the accessory again as if it was new.
