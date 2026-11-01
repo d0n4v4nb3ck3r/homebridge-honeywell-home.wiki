@@ -1,1 +1,2 @@
-Thanks to [@oznu](https://github.com/oznu) for implementing the capability to write to the Honeywell's API and adding his Easy-Config portal UI for [homebridge-config-ui-x](https://github.com/oznu/homebridge-config-ui-x).
+- To [@donavanbecker](https://github.com/donavanbecker): the original creator and maintainer of this plugin.
+- Thanks to [@oznu](https://github.com/oznu) for implementing the capability to write to the Honeywell's API and adding his Easy-Config portal UI for [homebridge-config-ui-x](https://github.com/homebridge/homebridge-config-ui-x).
