@@ -63,6 +63,6 @@ The credentials above come from a (free) Resideo developer account. To create th
 | `devices` | `array` | - |  |
 | `refreshRate` | `number` | - | Indicates the number of seconds between polls of the Resideo service. |
 | `pushRate` | `number` | - | Indicates the number of seconds between pushes to Honewell Home API. |
-| `logging` | `string` | `` | None turns off all messages from this plugin. Standard shows normal activity, warnings and errors. Debug adds detailed messages, and is what to use when reporting a problem. Default behaves the same as Standard. |
+| `logging` | `string` | `default` | None turns off all messages from this plugin. Standard shows normal activity, warnings and errors. Debug adds detailed messages, and is what to use when reporting a problem. Default behaves the same as Standard, and also shows debug messages when Homebridge's own debug mode is on. |
 | `allowInvalidCharacters` | `boolean` | - | If true, invalid characters will be allowed in the device name. |
-| `convertUnits` | `string` | `` | Override automatic API unit handling when temperatures are reported with the wrong unit. |
+| `convertUnits` | `string` | `auto` | Override automatic API unit handling when temperatures are reported with the wrong unit. |
