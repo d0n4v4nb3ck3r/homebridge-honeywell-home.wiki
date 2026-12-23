@@ -5,7 +5,7 @@ Here are some of the common problems you may experience with the plugin and how 
 The plugin could not get an access token from Resideo, so it cannot find your devices. You may also see `Please re-link your account in the Homebridge UI.`
 
 * Open the plugin settings in the Homebridge UI and go to the **Account** tab.
-* Enter your Consumer Key and Consumer Secret, click **Continue**, and sign in with your Honeywell Home / Resideo app account.
+* Enter your Consumer Key and Consumer Secret, click **Relink Account** (or **Link Account**), and sign in with your Honeywell Home / Resideo app account.
 * Restart Homebridge.
 
 ### "Too Many Requests"
