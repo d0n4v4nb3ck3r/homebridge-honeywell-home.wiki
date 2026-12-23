@@ -20,7 +20,7 @@ Homebridge plugin to integrate Resideo (Honeywell Home) devices into HomeKit
 - This plugin allows you to view and control your [Resideo](https://www.resideo.com) (Honeywell Home) devices within HomeKit. The plugin:
   - requires a (free) Resideo developer account to work - this is separate from the Resideo account you use in the Resideo app
   - connects to the Resideo cloud to discover and control your devices
-  - uses Matter automatically when Matter is turned on in Homebridge, and uses HomeKit (HAP) otherwise
+  - uses HomeKit (HAP) for your devices - it does not support Matter yet. In v3.2.7 and earlier, turn off **Enable Matter** in the plugin settings if Matter is on for the bridge, or your devices are removed
 
 ### Prerequisites
 
@@ -43,6 +43,7 @@ Homebridge plugin to integrate Resideo (Honeywell Home) devices into HomeKit
 - T6 Thermostat - already HomeKit certified
 - T5 Thermostat - already HomeKit certified
 - Round Thermostat - already HomeKit certified
+- D6 Pro (ductless controller)
 - Some Total Comfort Control thermostats
   - Pushing commands may not be supported on some.
 - WiFi Water Leak & Freeze Detector
